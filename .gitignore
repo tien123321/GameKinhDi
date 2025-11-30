@@ -1,0 +1,9 @@
+﻿DemoGameHornor/Library/
+DemoGameHornor/Temp/
+DemoGameHornor/Logs/
+DemoGameHornor/UserSettings/
+
+DemoGameHornor/*.csproj
+DemoGameHornor/*.sln
+DemoGameHornor/.vscode/
+
